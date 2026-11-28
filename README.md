@@ -1,8 +1,8 @@
 # BIA Assignment 8 – Supervised Learning Classification: Titanic Survival Prediction
 
-**Student:** Meryulis Zambrano
-**Program:** Diploma in Business Intelligence Analyst (BIA) – Willis College
-**Course:** Introduction to AI – Lesson 8: Supervised Learning – Classification
+- **Student:** Meryulis Zambrano
+- **Program:** Diploma in Business Intelligence Analyst (BIA) – Willis College
+- **Course:** Introduction to AI – Lesson 8: Supervised Learning – Classification
 
 ## Project description
 This project predicts whether a Titanic passenger survived (1) or not (0), a binary classification problem. It covers data preprocessing, exploratory data analysis (EDA), training and evaluation of four classification models, model interpretation, and a deployment and monitoring proposal.
@@ -31,7 +31,7 @@ This project predicts whether a Titanic passenger survived (1) or not (0), a bin
 ## How to set up and run the notebook
 **Option 1 – Google Colab (recommended)**
 1. Open [Google Colab](https://colab.research.google.com/) and select **File → Open notebook → GitHub**.
-2. Paste this repository URL and open `Assignment_8_Supervised_Learning_Classification.ipynb`.
+2. Paste this repository URL and open `Assignment_8_Supervised_Learning_Classification_Meryulis.ipynb`.
 3. Select **Runtime → Run all**. All the libraries are already installed in Colab, and the dataset is loaded from Seaborn, so you do not need to upload anything.
 
 **Option 2 – Jupyter Notebook (local)**
@@ -41,14 +41,14 @@ This project predicts whether a Titanic passenger survived (1) or not (0), a bin
    ```
 2. Clone the repository:
    ```
-   git clone https://github.com/meryuliszambrano-prog/BIA-Assignment-8-Supervised-Learning-Classification.git
+   git clone https://github.com/meryuliszambrano-prog/BIA-Supervised-Learning-Classification-titanic.git
    ```
 3. Run `jupyter notebook`, open the `.ipynb` file and run all the cells.
 
 ## Files
-- `Assignment_8_Supervised_Learning_Classification.ipynb`: notebook with code and outputs
+- `Assignment_8_Supervised_Learning_Classification_Meryulis.ipynb`: notebook with code and outputs
 - `Assignment_8_Report.pdf`: two-page report
-- `Assignment_8_Notebook.pdf`: notebook exported to PDF
+- `Assignment_8_Supervised_Learning_Classification_Meryulis.pdf`: notebook exported to PDF
 - `titanic.csv`: dataset
 - `README.md`: this file
 
